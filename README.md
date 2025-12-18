@@ -3,7 +3,7 @@ Projeto desenvolvido para a recuperação da disciplina de Desenvolvimento de Si
 Vídeo de Apresentação
 Clique no link abaixo para assistir à demonstração completa do sistema (execução do código, testes no Postman e banco de dados):
 
-Vídeo de Demonstração (Google Drive)**](https://drive.google.com/file/d/1aRmwcHuHjTJBiaTH-bzo1fIxH1W7mQdE/view?usp=drivesdk)
+Vídeo de Demonstração (Google Drive) https://drive.google.com/file/d/1aRmwcHuHjTJBiaTH-bzo1fIxH1W7mQdE/view?usp=drivesdk
 
 Tecnologias Utilizadas
 * Java 21 / Spring Boot
